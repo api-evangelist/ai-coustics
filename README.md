@@ -90,14 +90,21 @@ Model Context Protocol servers that expose the API to agents.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ai Coustics Authentication](https://apis.io/security/ai-coustics/ai-coustics-authentication/)
-- [Ai Coustics Domain Security](https://apis.io/security/ai-coustics/ai-coustics-domain-security/)
+- [ai-coustics Authentication](https://apis.io/security/ai-coustics/ai-coustics-authentication/)
+- [ai-coustics Domain Security](https://apis.io/security/ai-coustics/ai-coustics-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Ai Coustics Plans Pricing](https://apis.io/plans/ai-coustics/ai-coustics-plans-pricing/)
+- [ai-coustics Plans Pricing](https://apis.io/plans/ai-coustics/ai-coustics-plans-pricing/)
+- [ai-coustics Price Estimates](https://apis.io/plans/ai-coustics/ai-coustics-price-estimates/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [ai-coustics Finops](https://apis.io/finops/ai-coustics/ai-coustics-finops/)
 
 ## Where to find this API
 
@@ -117,18 +124,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 40.6** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 41.6** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 34.2 |
+| Operational transparency | 38.1 |
 | Developer ergonomics | 66.7 |
-| Access clarity | 76.3 |
+| Access clarity | 83.0 |
 
-**Agent readiness 4.7** — human-only
+**Agent readiness 4.6** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -153,8 +160,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 18.2** — AI & Biometrics
+**Regulatory alignment 12.7** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ai-coustics/](https://apis.io/providers/ai-coustics/).
 
